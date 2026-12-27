@@ -1,0 +1,15 @@
+# PRIVATE: backups, images and logs hold the Wi-Fi password and device keys. Never commit them.
+/data/
+*.zip
+*.bin
+*.img
+*.zst
+*.log
+
+# Downloaded or created by 0-Setup.cmd
+/downloads/
+/driver/
+/tool/
+/tool-unpack/
+/uv/
+/venv/
